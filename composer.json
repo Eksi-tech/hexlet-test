@@ -1,0 +1,17 @@
+{
+    "name": "wasex/tests",
+    "description": "Tests for learnig",
+    "authors": [
+        {
+            "name": "Viktor Safonov",
+            "email": "viktor.safonov1223@gmail.com"
+        }
+    ],
+    "require": {
+        "webmozart/assert": "^1.12"
+    },
+
+  "autoload": {
+    "files": ["src/random.php"]
+  }
+}
